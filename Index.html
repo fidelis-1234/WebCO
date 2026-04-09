@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebCo</title>
+    <style>
+        body{
+            background-color: white;
+        }
+        header{
+            background-color: black;
+            color: white;
+            text-align: center;
+            margin: 20px;
+            padding: 10px;
+        }
+        nav{
+            background-color: black;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            margin: 20px;
+            position: sticky;
+            z-index: 1;
+            top: 0;
+            
+        }
+        h2{
+            border-bottom: 2px solid black;
+            margin: 20px;
+            padding-bottom: 5px;
+        }
+        .newsbox{
+            background-color: white;
+            display: flex;
+            flex-wrap: wrap;
+            border-radius: 10px;
+            border: 2px solid black;
+            margin: 20px;
+            width: 50%;
+            padding: 20px;
+        }
+        .container{
+            padding: 20px;
+        }
+        footer{
+            background-color: black;
+            text-align: center;
+            padding: 10px;
+            color: white;
+        }
+        marquee{
+            font-size: 30px;
+            color: red;
+            text-decoration: underline;
+        }
+        input{
+            border-radius: 5px;
+        }
+        #end{
+            width:500px;
+            height: 40px;
+            font-size:20px;
+            margin: 10px;
+        }
+        .sbar{
+            height: 40px;
+        }
+        summary{
+            padding: 20px;
+        }
+        .sub{
+            background-color: blue;
+            margin: 5px;
+            border-radius: 5px;
+            color: white;
+            font-size: 15px;
+        }
+        table{
+            width: 50%;
+            padding: 20px;
+            text-align: center;
+        }
+        input{
+            margin: 10px;
+        }
+        textarea{
+            margin: 10px;
+        }
+        #done{
+            margin: 10px;
+            background-color: blue;
+            color: white;
+            padding: 5px;
+            border-radius: 4px;
+        }
+        .flex{
+            margin-left: 70%;
+            background-color: black;
+        }
+        .e{
+            background-color: white;
+            color: red;
+            padding: 20px;
+            border-radius: 0 50px 0 50px;
+        }
+        #navi{
+            height: 25px;
+        }
+        .➕{
+            margin: 2px;
+        }
+        #nmarquee{
+            background-color: black;
+            padding: 10px;
+            color: white;
+        }
+        select{
+            margin: 10px;
+        }
+        summary{
+            list-style: none;
+        }
+        #dflex{
+            margin-left: 70%;
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <h1>WebCo News</h1>
+        <p>Welcome to WebCo News, your source for latest updates</p>
+    </header>
+    <nav>
+        <button>
+            <a href="#sport">Sport</a>
+        </button>
+        <button>
+            <a href="#academics">Academics</a>
+        </button>
+        <button>
+            <a href="#health">Health</a>
+        </button>
+        <button>
+            <a href="#food&tourism">Food&Tourism</a>
+        </button>
+        <button>
+            <a href="#tech">Tech</a>
+        </button>
+        <button>
+            <a href="#weather">Weather</a>
+        </button>
+        <button>
+            <a href="#fashion">Fashion</a>
+        </button>
+        <button>
+            <a href="#politics">Politics</a>
+        </button>
+        <input id="navi" type="search" placeholder="search WebCo">
+        <button>🔍</button>
+    </nav>
+    <marquee behaviour="scroll" direction="right" ><i id="marquee"> BREAKING NEWS THIS HOUR!!!</i></h1>
+    </marquee>
+    <article>
+    <h2>Bringing you <mark>latest news</mark> 
+        from top and reliable news outlets:</h2>
+    <ul>
+        <li>CNN</li>
+        <li>Al jazeera</li>
+        <li>ESPN</li>
+        <li>BBC</li>
+        <li>MSN</li>
+        <li>Vogue</li>
+        <li>Sky news</li>
+        <li>Skysports news</li>
+        <li>Channel news</li>
+        <li>SilverBird news</li>
+        <li>Punch news</li>
+    </ul>
+    <div class="cointainer">
+        <section id="sport"  class="section">
+            <h2>Sports</h2>
+            <div class="newsbox">
+                <a href="https://www.espn.com">
+                <img src="https://cdn.punchng.com/wp-content/uploads/2025/10/15071431/2026.jpg"
+                width="150px" height="150px">
+                    <h3><mark>World Cup 2026</mark></h3>
+                    <p>click to read full sports updates on ESPN.</p>
+                </a><br>
+                <video src="Download (1).mp4" controls width="60%">Download (1).mp4</video>
+            </div>
+            <div class="newsbox">
+                <a href="https://www.bbc.com/">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzQPUXehRsAHqFEvlKcYHHesnIfJ5oi56oGA&s"
+                 width="100px
+                " height="100px">
+                    <h3>World Cup 2026 Absentees And Favourites</h3>
+                    <p>click to read full sports updates on BBC.</p>
+                </a><br>
+                <ul>
+                <li><p>French national football team anthem 2026</p>
+                    <p><strong>"boosting of a star stunned squad"-French
+                    </strong></p>
+                    <video src="Download.mp4" controls width="60%">
+                    Download.mp4</video>
+                </li>
+            </div>
+        </section>
+        <section id="academics" class="section">
+            <h2>Academics</h2>
+            <div class="newsbox">
+                <a href="https://hensarduniversity.edu.ng/">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi5dY28rtWs1XgABFhnpWY53mp96MSA9yM4A&s" 
+                width="100px
+                " height="100px">
+                    <h3><i>Hensard University Admission...</i> </h3>
+                    <p>click to read full Academics updates.</p>
+                </a>
+            </div>
+            <div class="newsbox">
+                <a href="https://www.aljazeera.com/video/the-take-2/2026/4/1/aje-onl-tt_irn_scholasticide_av_v3-010426">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSCgPzhaGPLxkYvsHGqcpwI_iqAswCrmzxfQ&s"
+                 width="100px
+                " height="100px">
+                    <h3>Iran Academics....</h3>
+                    <p>click to read full academics updates on aljazeera.</p>
+                </a>
+        </section>
+        <section id="health" class="section">
+            <h2>Health</h2>
+            <div class="newsbox">
+                <a href="https://healthwise.punchng.com/30-students-hospitalised-after-suspected-gas-leak-at-ogun-school/">
+                <img src="data:image/png;base64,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" 
+                width="100px
+                " height="100px">
+                    <h3>Students 30-students hospitalised aimed GAS LEAK</h3>
+                    <p>click to read full updates on this story on The Punch.</p>
+                </a>
+            </div>
+            <div class="newsbox">
+                <a href="https://edition.cnn.com/2026/03/31/health/lyme-disease-vaccine-kennedy">
+                <img src="https://media.cnn.com/api/v1/images/stellar/prod/cnn-headlines-international-placeholder-generic.png?c=16x9&q=w_1280,c_fill"
+                 width="100px
+                " height="100px">
+                    <h3>Health: lyme-disease-vaccine-kennedy</h3>
+                    <p>click to read full report updates on CNN.</p>
+                </a>
+        </section>
+        <section id="food&tourism" class="section">
+            <h2>Food & Tourism</h2>
+            <div class="newsbox">
+                <a href="https://www.bbc.com/travel/article/20260402-the-floridian-beach-town-that-looks-like-santorini">
+                <img src="https://ichef.bbci.co.uk/images/ic/1376x774/p0nb978g.jpg.webp" 
+                width="100px
+                " height="100px">
+                    <h3>Top travel destinations</h3>
+                    <p>click to read full updates on BBC.</p>
+                </a>
+            </div>
+            <div class="newsbox">
+                <a href="https://www.aljazeera.com/sponsored/van-gateway-to-the">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSCgPzhaGPLxkYvsHGqcpwI_iqAswCrmzxfQ&s"
+                 width="100px
+                " height="100px">
+                    <h3>Gate way to the east...</h3>
+                    <p>click to read full tourist travels updates on aljazeera.</p>
+                </a>
+        </section>
+        <section id="tech" class="section">
+            <h2>tech</h2>
+            <div class="newsbox">
+                <a href="https://www.bbc.com/news/articles/cvge91r9j80o">
+               <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzQPUXehRsAHqFEvlKcYHHesnIfJ5oi56oGA&s"
+               width="100px" height="100px">
+                    <h3>Mass robotaxi malfunction...</h3>
+                    <p>click to read full updates on BBC.</p>
+                </a>
+            </div>
+            <div class="newsbox">
+                <a href="https://www.bbc.com/news/articles/c2k35lg92dpo">
+                <img src="https://ichef.bbci.co.uk/news/480/cpsprodpb/2d45/live/714dfc10-2e9f-11f1-90b9-6ffcd881a7dc.jpg.webp"
+                 width="100px
+                " height="100px">
+                    <h3>SpaceX "Elon Musk's</h3>
+                    <p>click to read full details, all on BBC .</p>
+                </a>
+        </section>
+        <section id="weather" class="section">
+            <h2>Weather</h2>
+            <div class="newsbox">
+                <a href="https://weather.com/weather/today/l/90bd353add84fcd708d10acd6d364bb09e4a8048410ed828f84d1cf2b4c4e859">
+               <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQosVwPYd90-EFQF8Gc_BCwTf128YYBWWMSUQ&s"
+               width="100px" height="100px">
+                    <h3>Weather updates</h3>
+                    <p>click to read full updates on Channel news.</p>
+                </a>
+            </div>
+            <div class="newsbox">
+                <a href="https://edition.cnn.com/weather">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnK6GBlECYyaAMjMo1wuq7gEPdI_yepMZW7g&s"
+                 width="100px
+                " height="100px">
+                    <h3>CNN Weather update...</h3>
+                    <p>click to get full weather details on CNN</p>
+                </a>
+        </section>
+        <section id="fashion" class="section">
+            <h2>Fashion</h2>
+            <div class="newsbox">
+                <a href="https://www.vogue.com">
+               <img src="https://assets.vogue.com/photos/67cd80ccedcc5bdb52e484b1/3:4/pass/00027-kenzo-fall-2025-ready-to-wear-credit-gorunway.jpg"
+               width="100px" height="150px">
+                    <h3>Summer Trends</h3>
+                    <p><em>Explore fashion trends on vogue.</em></p>
+                </a>
+            </div>
+            <div class="newsbox">
+                <a href="https://www.elle.com/fashion/">
+                <img src="https://hips.hearstapps.com/hmg-prod/images/6f7029f9-7a89-48c0-933a-420f97b821fb.jpg?crop=1xw:1xh;center,top&resize=980:*"
+                 width="250px
+                " height="150px">
+                    <h3>Fashion week</h3>
+                    <p>Latest from global fashion shows.</p>
+                </a>
+        </section>
+        <section id="politics" class="section">
+            <h2>Politics</h2>
+            <div class="newsbox">
+                <a href="https://www.bbc.com">
+               <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfSSi4XVZJLttWLesi3Vc7d4BpR5o7E7Oq1w&s"
+               width="100px" height="100px">
+                    <h3>Election updates</h3>
+                    <p>Latest political news from BBC.</p>
+                </a>
+            </div>
+            <div class="newsbox">
+                <a href="https://wWW.aljazeera.com">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYsmcH9R4Hjfkd4htdgBZQcxMSOaMr0Kirrw&s"
+                 width="200px
+                " height="150px">
+                    <h3>Global Affairs</h3>
+                    <p>International news coverage.</p>
+                </a>
+        </section>
+    </div>
+    <section id="Music" class="section">
+            <h2>Music Culture AD</h2>
+            <div class="newsbox">
+                <span>
+                    <a href="https://mdundo.com/">Listen more
+                <h3>Visit mdundo</h3><br>
+                </a>
+                </span>
+                <audio controls src="UEFA-CHAMPIONS-LEAGUE-Hala-Madridy-nada-ms-ft-RedOne.mp3">
+    </audio><br>
+            </div>
+        </section>
+    <div class="container">
+        <h4>
+            <marquee id="nmarquee" behaviour="scroll" direction="right">
+                News Flash!!!
+            </marquee>
+        </h4>
+    <table border="10">
+        <tr>
+            <th> Upcoming Events</th>
+            <th>Time</th>
+            <th>Location</th>
+            <th>Ticket prices</th>
+        </tr>
+        <tr>
+            <td><li>World Cup 2026</li></td>
+            <td>July</td>
+            <td>US/Mexico/Canada</td>
+            <td>$200</td>
+        </tr>
+        <tr>
+        <td><li>Uefa Champions League Finals</li></td>
+        <td>May</td>
+        <td>Istanbul</td>
+        <td>$100</td>
+        </tr>
+        <tr>
+            <td><li>Easter Period</li></td>
+            <td>April 5th</td>
+            <td>Universal</td>
+            <td>---</td>
+        </tr>
+    </table>
+    </div>
+        <details>
+            <summary>▶️Leave a message</summary>
+            <form>
+                <input type="email" placeholder="username"><br>
+                <select>
+                    <option>European</option>
+                    <option>Africa</option>
+                    <option>Asian/Middle east</option>
+                    <option>America's</option>
+                </select><br>
+                <textarea placeholder="whats on your mind?" cols="30" rows="5">
+                </textarea><br>
+                <button type="submit" id="done">Submit</button>
+            </form>
+        </details>
+    <footer>
+        <details id="dflex">
+             <summary>🔽</summary>
+            <article class="e">
+            <p>Discover more:</p>
+            <button class="➕">➕Notification</button>
+            <button class="➕">➕Entertainments</button>
+            <button class="➕">➕Cell phones</button>
+            <button class="➕">➕Cars</button>
+            <button class="➕">➕Market</button>
+            </article>
+        </details>
+        <h1>More from WebCo</h1>
+        <p>For First Hand News/ Breaking News:</p>
+        <p>subscribe to WebCo news letter's</p>
+        <form>
+            <input type="email" placeholder="email address @"><br>
+        <button class="sub">subscribe</button>
+        </form>
+        <input id="end" type="search" placeholder="search WebCO..."><button class="sbar">🔍</button>
+        
+        <p>&copy; 2026 WebCo</p>
+    </footer>
+</body>
+</html>
